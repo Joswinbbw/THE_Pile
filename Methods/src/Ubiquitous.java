@@ -2,7 +2,7 @@ import java.util.Arrays;
 import java.util.Random;
 import java.util.concurrent.ThreadLocalRandom;
 
-class Methods {
+class Ubiquitous {
     final private static Random rand = new Random();
 
     // W3

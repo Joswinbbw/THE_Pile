@@ -1,7 +1,7 @@
 import java.lang.IllegalArgumentException;
 
 
-class ExceptionExampleCash {
+class CashPayment {
     private static void cashPayment(Double amountDue, Double amountAvailable) throws IllegalArgumentException {
         if (amountDue < 0) {
             throw new IllegalArgumentException("Expected Non-Negative number in parameter amountDue.");

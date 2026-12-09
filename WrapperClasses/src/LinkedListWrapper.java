@@ -3,7 +3,7 @@ import java.util.List;
 import java.util.LinkedList;
 
 
-public class WrapperClasses {
+public class LinkedListWrapper {
     public static void main(String[] args) {
         Integer[] array = {5, 4, 3, 4, 1};
         List<Integer> list = Arrays.asList(array);
