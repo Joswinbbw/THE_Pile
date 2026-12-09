@@ -11,16 +11,24 @@ class ExceptionExampleLocale {
     }
 
     public static void main(String[] args) {
-        double result = 0.0d;
+    Scanner input = new Scanner(System.in);
 
-        String sampleNumber = "23,213";
+        double result = 0.0d;
+        boolean successful = true;
+
+        String sampleNumber = "23asd213";
         Locale sampleLocale = Locale.GERMAN;
 
-        try {
-            result = getNumberFromString(sampleLocale, sampleNumber);
-        } catch (ParseException e) {
-            System.err.println(e.getMessage());
-        }
+        do {
+            try {
+                result = getNumberFromString(sampleLocale, sampleNumber);
+            } catch (ParseException e) {
+                successful = false;
+                System.out.println("Renter a correct number:");
+                sampleNumber = input.nextLine();
+                System.err.println(e.getMessage());
+            }
+        } while (successful);
 
         System.out.println(result);
     }
